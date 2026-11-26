@@ -23,4 +23,6 @@ Features:
 
 - In Hardmode, meteorite slowly cools down (cold meteorite no longer spawns meteor heads, still drops the same thing)
 
+- In For the Worthy worlds, falling stars can hit players
+
 - A few other minor things

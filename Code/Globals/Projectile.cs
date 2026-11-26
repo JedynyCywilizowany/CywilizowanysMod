@@ -8,7 +8,7 @@ public class CywilsGlobProjectile : GlobalProjectile
 {
 	public override void SetDefaults(Projectile Projectile)
 	{
-		if (Projectile.type==ProjectileID.FallingStar)
+		if (Main.getGoodWorld&&Projectile.type==ProjectileID.FallingStar)
 		{
 			Projectile.friendly=true;
 			Projectile.hostile=true;
